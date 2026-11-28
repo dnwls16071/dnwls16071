@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [외부 우선 Dual Write를 DB 우선과 비교하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/25_comparing_external_first_and_database_first_writes.md)
-- [Database Performance and Query Execution Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/01_database_performance_and_query_execution_architecture.md)
-- [Database Connections and Pooling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/database-interview/05_database_connections_and_pooling.md)
-- [Decorator Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/16_decorator_pattern.md)
-- [Testing Orchestrated Saga Failure Paths](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/36_testing_orchestrated_saga_failure_paths.md)
-- [Test Fixtures and State Isolation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/test-driven-development/03_test_fixtures_and_state_isolation.md)
-- [헥사고날 아키텍처: 포트와 어댑터로 업무 로직을 기술에서 떼어 내기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-pattern/09_decoupling_business_logic_from_technology_with_ports_and_adapters.md)
+- [PostgreSQL JSONB, Indexing, and Performance Tuning](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/04_postgresql_jsonb_indexing_and_performance_tuning.md)
+- [Index Dives for IN Predicates](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/06_index_dives_for_in_predicates.md)
+- [Cache Fundamentals and Redis Cluster](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/01_cache_fundamentals_and_redis_cluster.md)
+- [Clustered and Secondary Indexes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/06_clustered_and_secondary_indexes.md)
+- [Readable and Reliable Tests](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/practical-testing/06_readable_and_reliable_tests.md)
+- [Starting Temporal Workflows from Kafka Events](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/20_starting_temporal_workflows_from_kafka_events.md)
+- [Entity-Attribute-Value Modeling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/20_entity_attribute_value_modeling.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
