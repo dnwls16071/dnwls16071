@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [PostgreSQL JSONB, Indexing, and Performance Tuning](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/04_postgresql_jsonb_indexing_and_performance_tuning.md)
-- [Index Dives for IN Predicates](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/06_index_dives_for_in_predicates.md)
-- [Cache Fundamentals and Redis Cluster](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/01_cache_fundamentals_and_redis_cluster.md)
-- [Clustered and Secondary Indexes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/06_clustered_and_secondary_indexes.md)
-- [Readable and Reliable Tests](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/practical-testing/06_readable_and_reliable_tests.md)
-- [Starting Temporal Workflows from Kafka Events](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/20_starting_temporal_workflows_from_kafka_events.md)
-- [Entity-Attribute-Value Modeling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/20_entity_attribute_value_modeling.md)
+- [MySQL Collations and String Comparison](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/37_mysql_collations_and_string_comparison.md)
+- [Designing a Swipe-Based Dating Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/25_designing_a_swipe_based_dating_service.md)
+- [Flyweight Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/11_flyweight_pattern.md)
+- [Analyzing and Controlling RAG Token Costs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/14_analyzing_and_controlling_rag_token_costs.md)
+- [JDK Dynamic Proxies and CGLIB](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-advanced/04_jdk_dynamic_proxies_and_cglib.md)
+- [Diagnosing Filesort and Enabling Early Termination](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/07_diagnosing_filesort_and_enabling_early_termination.md)
+- [Registering a MySQL Outbox Connector](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/21_registering_a_mysql_outbox_connector.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
