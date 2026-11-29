@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [MySQL Collations and String Comparison](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/37_mysql_collations_and_string_comparison.md)
-- [Designing a Swipe-Based Dating Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/25_designing_a_swipe_based_dating_service.md)
-- [Flyweight Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/11_flyweight_pattern.md)
-- [Analyzing and Controlling RAG Token Costs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/14_analyzing_and_controlling_rag_token_costs.md)
-- [JDK Dynamic Proxies and CGLIB](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-advanced/04_jdk_dynamic_proxies_and_cglib.md)
-- [Diagnosing Filesort and Enabling Early Termination](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/07_diagnosing_filesort_and_enabling_early_termination.md)
-- [Registering a MySQL Outbox Connector](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/21_registering_a_mysql_outbox_connector.md)
+- [Transactions, Isolation, and MVCC](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/database-interview/01_transactions_isolation_and_mvcc.md)
+- [Implementing Saga Inventory Compensation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/30_implementing_saga_inventory_compensation.md)
+- [Tuning Kafka Producer Batching, Retries, and Delivery](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/19_tuning_kafka_producer_batching_retries_and_delivery.md)
+- [Spring Batch Database Readers, Writers, and Delegation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/20_spring_batch_database_readers_writers_and_delegation.md)
+- [Understanding Objects and Dependencies](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/01_understanding_objects_and_dependencies.md)
+- [Spring Batch Execution Listeners](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/11_spring_batch_execution_listeners.md)
+- [URIs, URLs, and Browser Request Flow](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/02_uris_urls_and_browser_request_flow.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
