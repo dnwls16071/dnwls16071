@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Transactions, Isolation, and MVCC](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/database-interview/01_transactions_isolation_and_mvcc.md)
-- [Implementing Saga Inventory Compensation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/30_implementing_saga_inventory_compensation.md)
-- [Tuning Kafka Producer Batching, Retries, and Delivery](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/19_tuning_kafka_producer_batching_retries_and_delivery.md)
-- [Spring Batch Database Readers, Writers, and Delegation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/20_spring_batch_database_readers_writers_and_delegation.md)
-- [Understanding Objects and Dependencies](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/01_understanding_objects_and_dependencies.md)
-- [Spring Batch Execution Listeners](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/11_spring_batch_execution_listeners.md)
-- [URIs, URLs, and Browser Request Flow](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/02_uris_urls_and_browser_request_flow.md)
+- [MySQL-to-PostgreSQL SQL Semantics and Migration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/08_mysql_to_postgresql_sql_semantics_and_migration.md)
+- [AWS Serverless Foundations for Bulk Notification Workflows](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture/19_aws_serverless_foundations_for_bulk_notifications.md)
+- [중복 지급을 막는 재시도와 실패 이력](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/26_retrying_payouts_without_duplicate_effects.md)
+- [개발자에서 아키텍트로: 결정과 책임의 범위를 넓히는 네 단계](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architect-growth-and-leadership/04_four_stages_of_growth_from_developer_to_architect.md)
+- [Managing Kubernetes Service Configuration and Reliability](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/17_managing_kubernetes_service_configuration_and_reliability.md)
+- [Building a Double-Entry Ledger](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-system/07_building_a_double_entry_ledger.md)
+- [Spring MVC Request Binding and HTTP Responses](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/06_spring_mvc_request_binding_and_http_responses.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
