@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Internet Networking Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/01_internet_networking_fundamentals.md)
-- [Designing a Metrics and Alerting System](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/32_designing_a_metrics_and_alerting_system.md)
-- [Tracing Kafka Internals from Producer to Consumer](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/10_tracing_kafka_internals_from_producer_to_consumer.md)
-- [Elasticsearch Document Operations and Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/elasticsearch/02_elasticsearch_document_operations_and_concurrency.md)
-- [Building a Front Controller Framework](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/04_building_a_front_controller_framework.md)
-- [Explaining the Debezium Connect Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/12_explaining_the_debezium_connect_architecture.md)
-- [Database Transactions and Locking](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/03_database_transactions_and_locking.md)
+- [Finding Top-K on an Event Stream](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/26_finding_top_k_on_an_event_stream.md)
+- [카프카 설치하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka-the-definitive-guide/02_installing_kafka.md)
+- [Spring Security Authentication and Authorization Events](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/10_spring_security_authentication_and_authorization_events.md)
+- [Persistence Context, Flushing, and Dirty Checking](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-spring-persistence/05_persistence_context_flushing_and_dirty_checking.md)
+- [Two-Phase Commit and Prepared Transaction Recovery](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture/22_two_phase_commit_and_prepared_transaction_recovery.md)
+- [Object-Oriented Programming in Java](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/java-interview/04_object_oriented_programming_in_java.md)
+- [Aurora PostgreSQL Vacuum, Bloat, and Transaction ID Monitoring](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-postgresql/09_vacuum_bloat_and_transaction_id_monitoring.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
