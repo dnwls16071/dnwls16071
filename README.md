@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [MySQL-to-PostgreSQL SQL Semantics and Migration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/08_mysql_to_postgresql_sql_semantics_and_migration.md)
-- [AWS Serverless Foundations for Bulk Notification Workflows](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture/19_aws_serverless_foundations_for_bulk_notifications.md)
-- [중복 지급을 막는 재시도와 실패 이력](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/26_retrying_payouts_without_duplicate_effects.md)
-- [개발자에서 아키텍트로: 결정과 책임의 범위를 넓히는 네 단계](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architect-growth-and-leadership/04_four_stages_of_growth_from_developer_to_architect.md)
-- [Managing Kubernetes Service Configuration and Reliability](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/17_managing_kubernetes_service_configuration_and_reliability.md)
-- [Building a Double-Entry Ledger](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-system/07_building_a_double_entry_ledger.md)
-- [Spring MVC Request Binding and HTTP Responses](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/06_spring_mvc_request_binding_and_http_responses.md)
+- [Aurora MySQL Writer DB Load and Write-Path Diagnostics](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-mysql/05_writer_db_load_and_write_path_diagnostics.md)
+- [Registering a MySQL Outbox Connector](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/21_registering_a_mysql_outbox_connector.md)
+- [Verifying Chat Delivery and Performance](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/chat-server-system/09_verifying_chat_delivery_and_performance.md)
+- [Querydsl Dynamic JPA Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/12_querydsl_dynamic_jpa_queries.md)
+- [Designing a Proximity Search Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/28_designing_a_proximity_search_service.md)
+- [PostgreSQL Execution Plans and Query Diagnostics](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/11_postgresql_execution_plans_and_query_diagnostics.md)
+- [Spring Batch Flow and Conditional Transitions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/04_spring_batch_flow_and_conditional_transitions.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
