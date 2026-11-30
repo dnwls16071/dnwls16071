@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Aurora MySQL Writer DB Load and Write-Path Diagnostics](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-mysql/05_writer_db_load_and_write_path_diagnostics.md)
-- [Registering a MySQL Outbox Connector](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/21_registering_a_mysql_outbox_connector.md)
-- [Verifying Chat Delivery and Performance](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/chat-server-system/09_verifying_chat_delivery_and_performance.md)
-- [Querydsl Dynamic JPA Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/12_querydsl_dynamic_jpa_queries.md)
-- [Designing a Proximity Search Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/28_designing_a_proximity_search_service.md)
-- [PostgreSQL Execution Plans and Query Diagnostics](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/11_postgresql_execution_plans_and_query_diagnostics.md)
-- [Spring Batch Flow and Conditional Transitions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/04_spring_batch_flow_and_conditional_transitions.md)
+- [Internet Networking Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/01_internet_networking_fundamentals.md)
+- [Designing a Metrics and Alerting System](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/32_designing_a_metrics_and_alerting_system.md)
+- [Tracing Kafka Internals from Producer to Consumer](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/10_tracing_kafka_internals_from_producer_to_consumer.md)
+- [Elasticsearch Document Operations and Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/elasticsearch/02_elasticsearch_document_operations_and_concurrency.md)
+- [Building a Front Controller Framework](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/04_building_a_front_controller_framework.md)
+- [Explaining the Debezium Connect Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/12_explaining_the_debezium_connect_architecture.md)
+- [Database Transactions and Locking](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/03_database_transactions_and_locking.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
