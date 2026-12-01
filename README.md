@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Finding Top-K on an Event Stream](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/26_finding_top_k_on_an_event_stream.md)
-- [카프카 설치하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka-the-definitive-guide/02_installing_kafka.md)
-- [Spring Security Authentication and Authorization Events](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/10_spring_security_authentication_and_authorization_events.md)
-- [Persistence Context, Flushing, and Dirty Checking](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-spring-persistence/05_persistence_context_flushing_and_dirty_checking.md)
-- [Two-Phase Commit and Prepared Transaction Recovery](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture/22_two_phase_commit_and_prepared_transaction_recovery.md)
-- [Object-Oriented Programming in Java](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/java-interview/04_object_oriented_programming_in_java.md)
-- [Aurora PostgreSQL Vacuum, Bloat, and Transaction ID Monitoring](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-postgresql/09_vacuum_bloat_and_transaction_id_monitoring.md)
+- [LATERAL Derived Tables for Top-N Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/30_lateral_derived_tables_for_top_n_queries.md)
+- [Window Functions, Frames, Rankings, and Percentiles](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-sql/06_window_functions_frames_rankings_and_percentiles.md)
+- [카프카 시작하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka-the-definitive-guide/01_get_started_with_kafka.md)
+- [Collapsing Concurrent Post Cache Misses](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/12_collapsing_concurrent_post_cache_misses.md)
+- [독립적으로 커밋되는 시스템과 지급 불변식](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/02_independent_commits_and_invariants.md)
+- [Optimizing Post Details with CQRS](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/10_optimizing_post_details_with_cqrs.md)
+- [Spring Cloud Config로 외부 설정 관리하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-cloud/09_managing_external_configuration_with_spring_cloud_config.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
