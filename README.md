@@ -68,12 +68,12 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [B-Tree Index Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database/07_b_tree_index_fundamentals.md)
-- [Jakarta Servlets and HTTP Messages](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/02_jakarta_servlets_and_http_messages.md)
-- [Remote Cache Bandwidth and Payload Measurement](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/09_remote_cache_bandwidth_and_payload_measurement.md)
-- [Separating Classes by Responsibility](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/04_separating_classes_by_responsibility.md)
-- [Introducing an Application Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/40_introducing_an_application_service.md)
-- [아키텍처 결정 전달: 이해관계자의 관심사로 설명하고 합의하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architect-growth-and-leadership/01_communicating_architectural_decisions_to_different_audiences.md)
+- [JVM Execution and Just-in-Time Compilation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/java-interview/01_jvm_execution_and_just_in_time_compilation.md)
+- [Getting Started with LLM Cost Monitoring in Spring AI](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/10_getting_started_with_llm_cost_monitoring.md)
+- [Spring Data JPA Query Methods and Pagination](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-jpa/02_spring_data_jpa_query_methods_and_pagination.md)
+- [부하 테스트로 병목 지점 파악하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/load-testing-guideline/02_bottleneck_identification.md)
+- [ThreadLocal and Request Context](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-advanced/01_threadlocal_and_request_context.md)
+- [Jenkins CI/CD with Git, Maven, Tomcat, and Docker](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jenkins/02_jenkins_ci_cd_with_git_maven_tomcat_and_docker.md)
 - [TCP, UDP, and Connection Lifecycle](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/02_tcp_udp_and_connection_lifecycle.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
