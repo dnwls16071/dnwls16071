@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [JVM Execution and Just-in-Time Compilation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/java-interview/01_jvm_execution_and_just_in_time_compilation.md)
-- [Getting Started with LLM Cost Monitoring in Spring AI](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/10_getting_started_with_llm_cost_monitoring.md)
-- [Spring Data JPA Query Methods and Pagination](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-jpa/02_spring_data_jpa_query_methods_and_pagination.md)
-- [부하 테스트로 병목 지점 파악하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/load-testing-guideline/02_bottleneck_identification.md)
-- [ThreadLocal and Request Context](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-advanced/01_threadlocal_and_request_context.md)
-- [Jenkins CI/CD with Git, Maven, Tomcat, and Docker](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jenkins/02_jenkins_ci_cd_with_git_maven_tomcat_and_docker.md)
-- [TCP, UDP, and Connection Lifecycle](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/02_tcp_udp_and_connection_lifecycle.md)
+- [Relational Inheritance Mapping](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/19_relational_inheritance_mapping.md)
+- [Defining a Service Layer](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/39_defining_a_service_layer.md)
+- [Elasticsearch Document Operations and Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/elasticsearch/02_elasticsearch_document_operations_and_concurrency.md)
+- [Amazon S3 복제, 수명 주기, 이벤트와 대량 작업](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws/22_operating_s3_replication_lifecycle_and_batch_jobs.md)
+- [Implementing the Point Confirm API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/21_implementing_the_point_confirm_api.md)
+- [AI Types and How Language Models Work](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/15_ai_types_and_how_language_models_work.md)
+- [Database Buffer Caching, Redis Rankings, and Fallbacks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/13_database_buffer_caching_redis_rankings_and_fallbacks.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
