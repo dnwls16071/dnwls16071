@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Spring Security Authentication Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/03_spring_security_authentication_architecture.md)
-- [Injecting ApiExecutor as a Callback](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/30_injecting_api_executor_as_a_callback.md)
-- [Servlet Exception Dispatch and Error Pages](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/14_servlet_exception_dispatch_and_error_pages.md)
-- [Modeling GraphQL Type Relationships](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/graphql/06_modeling_graphql_type_relationships.md)
-- [Spring AOP Pointcut Expressions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-advanced/10_spring_aop_pointcut_expressions.md)
-- [HTTP Semantics, Methods, and Versions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/04_http_semantics_methods_and_versions.md)
-- [Transforming ksqlDB Records with SQL Functions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/42_transforming_ksqldb_records_with_sql_functions.md)
+- [서비스 간 동기 HTTP 호출의 계약 설계하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-cloud/12_designing_synchronous_service_clients.md)
+- [Estimating System Capacity with Rough Calculations](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/02_estimating_system_capacity_with_rough_calculations.md)
+- [품질 목표와 시나리오: 설계부터 검증까지 같은 기준 사용하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-quality/03_defining_measurable_quality_goals_and_scenarios.md)
+- [Web Application Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/01_web_application_architecture.md)
+- [Reference Data and Code Tables](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/13_reference_data_and_code_tables.md)
+- [JPA Value Types, Embeddables, and Collections](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jpa/08_jpa_value_types_embeddables_and_collections.md)
+- [Testing Spring Batch Jobs and Verifying Restartability](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/24_testing_spring_batch_jobs_and_verifying_restartability.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
