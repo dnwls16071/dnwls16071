@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Combining Spring Data Access Technologies](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/13_combining_spring_data_access_technologies.md)
-- [Exposing Spring AI Metrics with Actuator](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/12_exposing_spring_ai_metrics_with_actuator.md)
-- [Designing a Map and Routing Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/30_designing_a_map_and_routing_service.md)
-- [Rolling Out Dynamic Configuration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/06_rolling_out_dynamic_configuration.md)
-- [Scaling Services with Load Balancing and Session Management](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/distributed-system-interview/02_scaling_services_with_load_balancing_and_session_management.md)
-- [메시지 동시성 테스트와 오류 코드 표준화](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/33_testing_message_concurrency_and_error_codes.md)
-- [Decorator Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/16_decorator_pattern.md)
+- [Spring Security Authentication Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/03_spring_security_authentication_architecture.md)
+- [Injecting ApiExecutor as a Callback](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/30_injecting_api_executor_as_a_callback.md)
+- [Servlet Exception Dispatch and Error Pages](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/14_servlet_exception_dispatch_and_error_pages.md)
+- [Modeling GraphQL Type Relationships](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/graphql/06_modeling_graphql_type_relationships.md)
+- [Spring AOP Pointcut Expressions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-advanced/10_spring_aop_pointcut_expressions.md)
+- [HTTP Semantics, Methods, and Versions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/04_http_semantics_methods_and_versions.md)
+- [Transforming ksqlDB Records with SQL Functions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/42_transforming_ksqldb_records_with_sql_functions.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
