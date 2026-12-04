@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Relational Inheritance Mapping](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/19_relational_inheritance_mapping.md)
-- [Defining a Service Layer](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/39_defining_a_service_layer.md)
-- [Elasticsearch Document Operations and Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/elasticsearch/02_elasticsearch_document_operations_and_concurrency.md)
-- [Amazon S3 복제, 수명 주기, 이벤트와 대량 작업](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws/22_operating_s3_replication_lifecycle_and_batch_jobs.md)
-- [Implementing the Point Confirm API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/21_implementing_the_point_confirm_api.md)
-- [AI Types and How Language Models Work](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/15_ai_types_and_how_language_models_work.md)
-- [Database Buffer Caching, Redis Rankings, and Fallbacks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/13_database_buffer_caching_redis_rankings_and_fallbacks.md)
+- [Combining Spring Data Access Technologies](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/13_combining_spring_data_access_technologies.md)
+- [Exposing Spring AI Metrics with Actuator](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/12_exposing_spring_ai_metrics_with_actuator.md)
+- [Designing a Map and Routing Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/30_designing_a_map_and_routing_service.md)
+- [Rolling Out Dynamic Configuration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/06_rolling_out_dynamic_configuration.md)
+- [Scaling Services with Load Balancing and Session Management](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/distributed-system-interview/02_scaling_services_with_load_balancing_and_session_management.md)
+- [메시지 동시성 테스트와 오류 코드 표준화](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/33_testing_message_concurrency_and_error_codes.md)
+- [Decorator Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/16_decorator_pattern.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
