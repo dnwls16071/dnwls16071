@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [서비스 간 동기 HTTP 호출의 계약 설계하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-cloud/12_designing_synchronous_service_clients.md)
-- [Estimating System Capacity with Rough Calculations](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/02_estimating_system_capacity_with_rough_calculations.md)
-- [품질 목표와 시나리오: 설계부터 검증까지 같은 기준 사용하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-quality/03_defining_measurable_quality_goals_and_scenarios.md)
-- [Web Application Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/01_web_application_architecture.md)
-- [Reference Data and Code Tables](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/13_reference_data_and_code_tables.md)
-- [JPA Value Types, Embeddables, and Collections](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jpa/08_jpa_value_types_embeddables_and_collections.md)
-- [Testing Spring Batch Jobs and Verifying Restartability](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/24_testing_spring_batch_jobs_and_verifying_restartability.md)
+- [Locking Reads with SELECT FOR UPDATE](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/31_locking_reads_with_select_for_update.md)
+- [브라우저 캐시는 언제 응답을 다시 쓸까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture/17_browser_caching_and_cache_policies.md)
+- [Handling Exceptions at Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/35_handling_exceptions_at_boundaries.md)
+- [RAG Fundamentals and Vector Store Retrieval](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/19_rag_fundamentals_and_vector_store_retrieval.md)
+- [Designing an Object Storage Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/35_designing_an_object_storage_service.md)
+- [Valkey Cluster Sharding and Redis Migration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/valkey/07_valkey_cluster_sharding_and_redis_migration.md)
+- [Running a Lightweight Local Kafka Environment](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/15_running_a_lightweight_local_kafka_environment.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
