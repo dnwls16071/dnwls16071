@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Locking Reads with SELECT FOR UPDATE](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/31_locking_reads_with_select_for_update.md)
-- [브라우저 캐시는 언제 응답을 다시 쓸까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture/17_browser_caching_and_cache_policies.md)
-- [Handling Exceptions at Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/35_handling_exceptions_at_boundaries.md)
-- [RAG Fundamentals and Vector Store Retrieval](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/19_rag_fundamentals_and_vector_store_retrieval.md)
-- [Designing an Object Storage Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/35_designing_an_object_storage_service.md)
-- [Valkey Cluster Sharding and Redis Migration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/valkey/07_valkey_cluster_sharding_and_redis_migration.md)
-- [Running a Lightweight Local Kafka Environment](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/15_running_a_lightweight_local_kafka_environment.md)
+- [Designing Federated GraphQL Subgraphs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/graphql/15_designing_federated_graphql_subgraphs.md)
+- [최대 힙과 우선순위 큐](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/data-structure-and-algorithms/17_heaps_and_priority_queues.md)
+- [Testing Orchestrated Saga Failure Paths](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/36_testing_orchestrated_saga_failure_paths.md)
+- [Implementing the Point Try API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/20_implementing_the_point_try_api.md)
+- [Operating AI Services with Observability and Guardrails](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/26_operating_ai_services_with_observability_and_guardrails.md)
+- [Distributed Tracing Overview and Target Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-tracing/01_distributed_tracing_overview_and_target_architecture.md)
+- [Flyweight Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/11_flyweight_pattern.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
