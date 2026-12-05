@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Designing Federated GraphQL Subgraphs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/graphql/15_designing_federated_graphql_subgraphs.md)
-- [최대 힙과 우선순위 큐](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/data-structure-and-algorithms/17_heaps_and_priority_queues.md)
-- [Testing Orchestrated Saga Failure Paths](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/36_testing_orchestrated_saga_failure_paths.md)
-- [Implementing the Point Try API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/20_implementing_the_point_try_api.md)
-- [Operating AI Services with Observability and Guardrails](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/26_operating_ai_services_with_observability_and_guardrails.md)
-- [Distributed Tracing Overview and Target Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-tracing/01_distributed_tracing_overview_and_target_architecture.md)
-- [Flyweight Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/11_flyweight_pattern.md)
+- [범위 기반 복구 Worker와 재처리 API 설계하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/46_running_recovery_workers_and_manual_replays.md)
+- [Program Execution and Process Management](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/operation-system-interview/01_program_execution_and_process_management.md)
+- [Java 보조 스트림과 객체 직렬화](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals/16_using_filter_streams_and_serialization.md)
+- [개발자에서 아키텍트로: 결정과 책임의 범위를 넓히는 네 단계](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architect-growth-and-leadership/04_four_stages_of_growth_from_developer_to_architect.md)
+- [Cloud Deployment Workflows with Jenkins and SonarQube](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jenkins/06_cloud_deployment_workflows_with_jenkins_and_sonarqube.md)
+- [Designing a Virtual Waiting Room](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/10_designing_a_virtual_waiting_room.md)
+- [아키텍트의 숫자 감각](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture/04_estimating_architecture_latency.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
