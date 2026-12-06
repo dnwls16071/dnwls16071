@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [범위 기반 복구 Worker와 재처리 API 설계하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/46_running_recovery_workers_and_manual_replays.md)
-- [Program Execution and Process Management](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/operation-system-interview/01_program_execution_and_process_management.md)
-- [Java 보조 스트림과 객체 직렬화](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals/16_using_filter_streams_and_serialization.md)
-- [개발자에서 아키텍트로: 결정과 책임의 범위를 넓히는 네 단계](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architect-growth-and-leadership/04_four_stages_of_growth_from_developer_to_architect.md)
-- [Cloud Deployment Workflows with Jenkins and SonarQube](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jenkins/06_cloud_deployment_workflows_with_jenkins_and_sonarqube.md)
-- [Designing a Virtual Waiting Room](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/10_designing_a_virtual_waiting_room.md)
-- [아키텍트의 숫자 감각](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture/04_estimating_architecture_latency.md)
+- [Testing Kotlin Coroutines with JUnit 5 and Virtual Time](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/13_testing_kotlin_coroutines_with_virtual_time.md)
+- [Building a RAG Ingestion Pipeline](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/21_building_a_rag_ingestion_pipeline.md)
+- [해시 테이블의 저장 위치와 충돌 처리](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/data-structure-and-algorithms/09_hash_tables_and_collisions.md)
+- [워커 풀과 작업 처리 구조 설계하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/multi_threading_and_concurrency/05_worker_pool_and_task_contracts.md)
+- [Argo Rollouts로 Canary·Blue-Green 배포하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/deploy/07_releasing_progressively_with_argo_rollouts.md)
+- [RSA 키 전달과 TLS 핸드셰이크](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ssl-and-cryptography/07_rsa_key_transport_and_tls_handshake.md)
+- [실제 API 요청으로 테스트 토큰 전송 검증하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/47_verifying_an_erc20_payout_end_to_end.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
