@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Testing Kotlin Coroutines with JUnit 5 and Virtual Time](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/13_testing_kotlin_coroutines_with_virtual_time.md)
-- [Building a RAG Ingestion Pipeline](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/21_building_a_rag_ingestion_pipeline.md)
-- [해시 테이블의 저장 위치와 충돌 처리](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/data-structure-and-algorithms/09_hash_tables_and_collisions.md)
-- [워커 풀과 작업 처리 구조 설계하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/multi_threading_and_concurrency/05_worker_pool_and_task_contracts.md)
-- [Argo Rollouts로 Canary·Blue-Green 배포하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/deploy/07_releasing_progressively_with_argo_rollouts.md)
-- [RSA 키 전달과 TLS 핸드셰이크](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ssl-and-cryptography/07_rsa_key_transport_and_tls_handshake.md)
-- [실제 API 요청으로 테스트 토큰 전송 검증하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/47_verifying_an_erc20_payout_end_to_end.md)
+- [Validating Pointwise Judge Results](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-evaluation-harness/06_validating_pointwise_judge_results.md)
+- [Publishing Board Events with a Transactional Outbox](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/09_publishing_board_events_with_a_transactional_outbox.md)
+- [Designing an Exchange Matching Engine](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/37_designing_an_exchange_matching_engine.md)
+- [Java Troubleshooting](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-performance-tuning-and-troubleshooting/03_java_troubleshooting.md)
+- [Alerting and Responding to Incidents with Grafana](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/observability/08_alerting_and_responding_to_incidents_with_grafana.md)
+- [Designing a Notification Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/14_designing_a_notification_service.md)
+- [Streaming Aggregation and Pre-Aggregated Tables](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/14_streaming_aggregation_and_preaggregated_tables.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
