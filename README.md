@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Validating Pointwise Judge Results](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-evaluation-harness/06_validating_pointwise_judge_results.md)
-- [Publishing Board Events with a Transactional Outbox](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/09_publishing_board_events_with_a_transactional_outbox.md)
-- [Designing an Exchange Matching Engine](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/37_designing_an_exchange_matching_engine.md)
-- [Java Troubleshooting](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-performance-tuning-and-troubleshooting/03_java_troubleshooting.md)
-- [Alerting and Responding to Incidents with Grafana](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/observability/08_alerting_and_responding_to_incidents_with_grafana.md)
-- [Designing a Notification Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design/14_designing_a_notification_service.md)
-- [Streaming Aggregation and Pre-Aggregated Tables](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/14_streaming_aggregation_and_preaggregated_tables.md)
+- [Rules: 명령 실행의 허용·승인·차단 정책 관리하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/codex/07_managing_ai_behavior_using_rules%20.md)
+- [Amazon EKS Autoscaling, GitOps, and Observability](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws-eks/05_eks_autoscaling_gitops_and_observability.md)
+- [Active Code Reading and Pragmatic Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/readable-code/06_active_code_reading_and_pragmatic_design.md)
+- [Refactoring WebApiExRateProvider](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/26_refactoring_web_api_exchange_rate_provider.md)
+- [Reducing Database Write Load with Redis Lists](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/redis/04_reducing_database_write_load_with_redis_lists.md)
+- [Detecting Hot Keys and Preventing Cache Stampedes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/11_detecting_hot_keys_and_preventing_cache_stampedes.md)
+- [Testing PaymentService with a Fixed Exchange Rate](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/17_testing_payment_service_with_a_fixed_exchange_rate.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
