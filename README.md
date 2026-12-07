@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Balancing Three Spring Boot Instances with Nginx](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/08_balancing_three_spring_boot_instances_with_nginx.md)
-- [트레이드오프: 품질과 비용을 함께 비교해 결정하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-quality/04_evaluating_architectural_tradeoffs.md)
-- [Designing a Real-Time Event-Driven Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/01_designing_a_real_time_event_driven_architecture.md)
-- [Vector Databases and Similarity Search for RAG](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/06_vector_databases_and_similarity_search.md)
-- [Building an AI Search API with Express](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/20_building_an_ai_search_api_with_express.md)
-- [JPA Mapping and Entity Identity in Domain Models](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/04_jpa_mapping_and_entity_identity_in_domain_models.md)
-- [JDBC Fundamentals and CRUD](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/01_jdbc_fundamentals_and_crud.md)
+- [HTTP Semantics, Methods, and Versions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/04_http_semantics_methods_and_versions.md)
+- [Java 파일 관리와 접근 경쟁 조건](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals/14_managing_java_files_and_access_races.md)
+- [Calling External APIs with Spring AI Tool Calling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/08_calling_external_apis_with_spring_ai_tools.md)
+- [문제로 찾는 24가지 패턴](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-pattern%E2%AD%90/02_twenty_four_patterns_by_problem.md)
+- [UUID Storage and Indexing in MySQL](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/38_uuid_storage_and_indexing_in_mysql.md)
+- [Preventing Double Booking Under Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/06_preventing_double_booking_under_concurrency.md)
+- [Choosing R2DBC Query APIs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-r2dbc/02_choosing_r2dbc_query_apis.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
