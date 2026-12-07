@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Rules: 명령 실행의 허용·승인·차단 정책 관리하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/codex/07_managing_ai_behavior_using_rules%20.md)
-- [Amazon EKS Autoscaling, GitOps, and Observability](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws-eks/05_eks_autoscaling_gitops_and_observability.md)
-- [Active Code Reading and Pragmatic Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/readable-code/06_active_code_reading_and_pragmatic_design.md)
-- [Refactoring WebApiExRateProvider](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/26_refactoring_web_api_exchange_rate_provider.md)
-- [Reducing Database Write Load with Redis Lists](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/redis/04_reducing_database_write_load_with_redis_lists.md)
-- [Detecting Hot Keys and Preventing Cache Stampedes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/11_detecting_hot_keys_and_preventing_cache_stampedes.md)
-- [Testing PaymentService with a Fixed Exchange Rate](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/17_testing_payment_service_with_a_fixed_exchange_rate.md)
+- [Balancing Three Spring Boot Instances with Nginx](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/08_balancing_three_spring_boot_instances_with_nginx.md)
+- [트레이드오프: 품질과 비용을 함께 비교해 결정하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-quality/04_evaluating_architectural_tradeoffs.md)
+- [Designing a Real-Time Event-Driven Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/01_designing_a_real_time_event_driven_architecture.md)
+- [Vector Databases and Similarity Search for RAG](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/06_vector_databases_and_similarity_search.md)
+- [Building an AI Search API with Express](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/20_building_an_ai_search_api_with_express.md)
+- [JPA Mapping and Entity Identity in Domain Models](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/04_jpa_mapping_and_entity_identity_in_domain_models.md)
+- [JDBC Fundamentals and CRUD](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/01_jdbc_fundamentals_and_crud.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
