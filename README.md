@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Threads and Concurrency Models](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/operation-system-interview/02_threads_and_concurrency_models.md)
-- [03\_monitoring\_infrastructure\_and\_services\_with\_use\_and\_red](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-design-for-operations%E2%AD%90/03_monitoring_infrastructure_and_services_with_use_and_red.md)
-- [Processing Order Events in Inventory](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/41_processing_order_events_in_inventory.md)
-- [Long Transactions and Connection Pool Exhaustion](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/52_long_transactions_and_connection_pool_exhaustion.md)
-- [DB 인덱스는 어디까지 읽어야 빨라질까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/25_understanding_database_index_access.md)
-- [Verifying Hexagonal Architecture Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/09_verifying_hexagonal_architecture_boundaries.md)
-- [Kotlin Coroutine Fundamentals: Jobs, Cancellation, and Exceptions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/01_kotlin_coroutine_fundamentals_jobs_and_cancellation.md)
+- [Building Spring AI MCP Clients and Servers](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/09_building_spring_ai_mcp_clients_and_servers.md)
+- [Ingesting ksqlDB Data with Kafka Connect and Datagen](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/47_ingesting_ksqldb_data_with_kafka_connect_and_datagen.md)
+- [Defining a Service Layer](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/39_defining_a_service_layer.md)
+- [Valkey Caching, TTL, and Invalidation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/valkey/02_valkey_caching_ttl_and_invalidation.md)
+- [Preventing Concurrent TCC Over-Reservations](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/17_preventing_concurrent_tcc_over_reservations.md)
+- [ConfigMap과 Secret으로 실행 설정 분리하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/05_understanding_k8s_via_app_features_configmap_secret.md)
+- [Troubleshooting Elasticsearch Cluster and Indexing Issues](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/elasticsearch/12_troubleshooting_elasticsearch_cluster_and_indexing_issues.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
