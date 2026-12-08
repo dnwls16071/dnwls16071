@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [HTTP Semantics, Methods, and Versions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/04_http_semantics_methods_and_versions.md)
-- [Java 파일 관리와 접근 경쟁 조건](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals/14_managing_java_files_and_access_races.md)
-- [Calling External APIs with Spring AI Tool Calling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/08_calling_external_apis_with_spring_ai_tools.md)
-- [문제로 찾는 24가지 패턴](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-pattern%E2%AD%90/02_twenty_four_patterns_by_problem.md)
-- [UUID Storage and Indexing in MySQL](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/38_uuid_storage_and_indexing_in_mysql.md)
-- [Preventing Double Booking Under Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/06_preventing_double_booking_under_concurrency.md)
-- [Choosing R2DBC Query APIs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-r2dbc/02_choosing_r2dbc_query_apis.md)
+- [서버를 늘렸는데 처리량은 왜 비례해서 늘지 않을까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/21_scaling_out_and_identifying_bottlenecks.md)
+- [데이터베이스, URL, Base64에서 인코딩 사용하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/24_using_character_encodings_in_databases_urls_and_base64.md)
+- [Running Local Models and APIs with Ollama](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/local-llm/03_running_local_models_and_apis_with_ollama.md)
+- [쿠버네티스 업그레이드 전략과 노드 스케줄링 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/14_kubernetes_upgrade.md)
+- [JDBC Fundamentals and CRUD](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/01_jdbc_fundamentals_and_crud.md)
+- [DNS Resolution and Record Types](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/03_dns_resolution_and_record_types.md)
+- [MyBatis SQL Mapping and Dynamic Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/09_mybatis_sql_mapping_and_dynamic_queries.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
