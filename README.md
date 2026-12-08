@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [서버를 늘렸는데 처리량은 왜 비례해서 늘지 않을까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/21_scaling_out_and_identifying_bottlenecks.md)
-- [데이터베이스, URL, Base64에서 인코딩 사용하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/24_using_character_encodings_in_databases_urls_and_base64.md)
-- [Running Local Models and APIs with Ollama](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/local-llm/03_running_local_models_and_apis_with_ollama.md)
-- [쿠버네티스 업그레이드 전략과 노드 스케줄링 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/14_kubernetes_upgrade.md)
-- [JDBC Fundamentals and CRUD](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/01_jdbc_fundamentals_and_crud.md)
-- [DNS Resolution and Record Types](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/03_dns_resolution_and_record_types.md)
-- [MyBatis SQL Mapping and Dynamic Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/09_mybatis_sql_mapping_and_dynamic_queries.md)
+- [Threads and Concurrency Models](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/operation-system-interview/02_threads_and_concurrency_models.md)
+- [03\_monitoring\_infrastructure\_and\_services\_with\_use\_and\_red](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-design-for-operations%E2%AD%90/03_monitoring_infrastructure_and_services_with_use_and_red.md)
+- [Processing Order Events in Inventory](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/41_processing_order_events_in_inventory.md)
+- [Long Transactions and Connection Pool Exhaustion](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/52_long_transactions_and_connection_pool_exhaustion.md)
+- [DB 인덱스는 어디까지 읽어야 빨라질까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/25_understanding_database_index_access.md)
+- [Verifying Hexagonal Architecture Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/09_verifying_hexagonal_architecture_boundaries.md)
+- [Kotlin Coroutine Fundamentals: Jobs, Cancellation, and Exceptions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/01_kotlin_coroutine_fundamentals_jobs_and_cancellation.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
