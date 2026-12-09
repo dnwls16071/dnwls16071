@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Building Spring AI MCP Clients and Servers](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/09_building_spring_ai_mcp_clients_and_servers.md)
-- [Ingesting ksqlDB Data with Kafka Connect and Datagen](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/47_ingesting_ksqldb_data_with_kafka_connect_and_datagen.md)
-- [Defining a Service Layer](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/39_defining_a_service_layer.md)
-- [Valkey Caching, TTL, and Invalidation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/valkey/02_valkey_caching_ttl_and_invalidation.md)
-- [Preventing Concurrent TCC Over-Reservations](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/17_preventing_concurrent_tcc_over_reservations.md)
-- [ConfigMap과 Secret으로 실행 설정 분리하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/05_understanding_k8s_via_app_features_configmap_secret.md)
-- [Troubleshooting Elasticsearch Cluster and Indexing Issues](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/elasticsearch/12_troubleshooting_elasticsearch_cluster_and_indexing_issues.md)
+- [Grading Exact Matches, Regex, and JSON Schema](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-evaluation-harness/02_grading_exact_matches_regex_and_json_schema.md)
+- [Join Algorithms and Query Performance](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-sql/02_join_algorithms_and_query_performance.md)
+- [Evaluating Two-Stage Retrieval and Cost](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/28_evaluating_two_stage_retrieval_and_cost.md)
+- [Controlling Kafka Consumer Offsets and Replay](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/22_controlling_kafka_consumer_offsets_and_replay.md)
+- [실제 API 요청으로 테스트 토큰 전송 검증하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/47_verifying_an_erc20_payout_end_to_end.md)
+- [JPQL and Object-Oriented Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jpa/09_jpql_and_object_oriented_queries.md)
+- [Memento Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/18_memento_pattern.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
