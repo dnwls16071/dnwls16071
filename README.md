@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Grading Exact Matches, Regex, and JSON Schema](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-evaluation-harness/02_grading_exact_matches_regex_and_json_schema.md)
-- [Join Algorithms and Query Performance](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-sql/02_join_algorithms_and_query_performance.md)
-- [Evaluating Two-Stage Retrieval and Cost](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/28_evaluating_two_stage_retrieval_and_cost.md)
-- [Controlling Kafka Consumer Offsets and Replay](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/22_controlling_kafka_consumer_offsets_and_replay.md)
-- [실제 API 요청으로 테스트 토큰 전송 검증하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/47_verifying_an_erc20_payout_end_to_end.md)
-- [JPQL and Object-Oriented Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jpa/09_jpql_and_object_oriented_queries.md)
-- [Memento Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/18_memento_pattern.md)
+- [Designing a Distributed Email Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/34_designing_a_distributed_email_service.md)
+- [Aurora MySQL Event Readiness and Local Lab Setup](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-mysql/01_event_readiness_and_local_mysql_lab.md)
+- [Test Failures and Safe Design Changes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/test-driven-development/04_test_failures_and_safe_design_changes.md)
+- [One-to-One and Many-to-Many Relationships](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/06_one_to_one_and_many_to_many_relationships.md)
+- [Command Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/17_command_pattern.md)
+- [Defining Chat Messages and Domain Ports](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/chat-server-system/03_defining_chat_messages_and_domain_ports.md)
+- [Aurora의 복구, 접근 제어, RDS Proxy 운영하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws/18_operating_aurora_backups_security_and_rds_proxy.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
