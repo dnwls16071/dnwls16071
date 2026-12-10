@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Designing a Distributed Email Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/34_designing_a_distributed_email_service.md)
-- [Aurora MySQL Event Readiness and Local Lab Setup](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-mysql/01_event_readiness_and_local_mysql_lab.md)
-- [Test Failures and Safe Design Changes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/test-driven-development/04_test_failures_and_safe_design_changes.md)
-- [One-to-One and Many-to-Many Relationships](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/06_one_to_one_and_many_to_many_relationships.md)
-- [Command Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/17_command_pattern.md)
-- [Defining Chat Messages and Domain Ports](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/chat-server-system/03_defining_chat_messages_and_domain_ports.md)
-- [Aurora의 복구, 접근 제어, RDS Proxy 운영하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws/18_operating_aurora_backups_security_and_rds_proxy.md)
+- [Uploading Media Directly to Object Storage](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/sns-system/11_uploading_media_directly_to_object_storage.md)
+- [Spring Batch Parallelism and Transaction Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/16_spring_batch_parallelism_and_transaction_boundaries.md)
+- [AWS 네트워킹 기초 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws/04_understanding_aws_networking_fundamentals.md)
+- [Building a RAG Ingestion Pipeline](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/21_building_a_rag_ingestion_pipeline.md)
+- [Testing Spring Batch Jobs and Verifying Restartability](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/24_testing_spring_batch_jobs_and_verifying_restartability.md)
+- [릴레이 배치 선점과 이벤트 순서](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/29_locking_and_ordering_outbox_batches.md)
+- [가정용 공유기와 NAT](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/network/02_understanding_home_routers_and_nat.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
