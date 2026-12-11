@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Serverless Microservices with Domain Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/18_serverless_microservices_with_domain_boundaries.md)
-- [Publisher-Subscriber Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/23_publisher_subscriber_pattern.md)
-- [Using CDC with Kafka and Debezium](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/02_using_cdc_with_kafka_and_debezium.md)
-- [Handling WebSocket Upgrades, Frames, and Sessions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/chat-server-system/06_handling_websocket_upgrades_frames_and_sessions.md)
-- [Designing Services for a Million Users](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/01_designing_services_for_a_million_users.md)
-- [Database Design Patterns Review and Next Steps](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/22_database_design_patterns_review_and_next_steps.md)
-- [Understanding Objects and Dependencies](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/01_understanding_objects_and_dependencies.md)
+- [Microservice Architecture Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/01_microservice_architecture_fundamentals.md)
+- [공유 메모리와 경쟁 상태 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/multi_threading_and_concurrency/07_shared_memory_and_races.md)
+- [Reactor Mono, Flux, and Subscription](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-webflux/02_reactor_mono_flux_and_subscription.md)
+- [Combining Spring Data Access Technologies](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/13_combining_spring_data_access_technologies.md)
+- [Spring Component Scanning](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-core/06_spring_component_scanning.md)
+- [Modular Monoliths with Hexagonal Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/03_modular_monoliths_with_hexagonal_boundaries.md)
+- [Organizing Agent Work and Protecting Tests](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/02_organizing_agent_work_and_protecting_tests.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
