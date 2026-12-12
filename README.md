@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Microservice Architecture Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/01_microservice_architecture_fundamentals.md)
-- [공유 메모리와 경쟁 상태 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/multi_threading_and_concurrency/07_shared_memory_and_races.md)
-- [Reactor Mono, Flux, and Subscription](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-webflux/02_reactor_mono_flux_and_subscription.md)
-- [Combining Spring Data Access Technologies](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/13_combining_spring_data_access_technologies.md)
-- [Spring Component Scanning](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-core/06_spring_component_scanning.md)
-- [Modular Monoliths with Hexagonal Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/03_modular_monoliths_with_hexagonal_boundaries.md)
-- [Organizing Agent Work and Protecting Tests](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/02_organizing_agent_work_and_protecting_tests.md)
+- [Inner Joins and Table Relationships](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database/01_inner_joins.md)
+- [Reranking Candidates with Cross-Encoders](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/27_reranking_candidates_with_cross_encoders.md)
+- [Aurora MySQL Reader CPU Spikes and Ranking Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-mysql/04_reader_cpu_spikes_and_ranking_queries.md)
+- [릴레이 배치 선점과 이벤트 순서](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/29_locking_and_ordering_outbox_batches.md)
+- [Object-Oriented Programming in Java](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/java-interview/04_object_oriented_programming_in_java.md)
+- [HTTP Request Data and API Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/05_http_request_data_and_api_design.md)
+- [Learning Tests and Spring REST Docs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/practical-testing/07_learning_tests_and_spring_rest_docs.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
