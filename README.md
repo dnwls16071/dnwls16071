@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Inner Joins and Table Relationships](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database/01_inner_joins.md)
-- [Reranking Candidates with Cross-Encoders](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/27_reranking_candidates_with_cross_encoders.md)
-- [Aurora MySQL Reader CPU Spikes and Ranking Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-mysql/04_reader_cpu_spikes_and_ranking_queries.md)
-- [릴레이 배치 선점과 이벤트 순서](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/29_locking_and_ordering_outbox_batches.md)
-- [Object-Oriented Programming in Java](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/java-interview/04_object_oriented_programming_in_java.md)
-- [HTTP Request Data and API Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/05_http_request_data_and_api_design.md)
-- [Learning Tests and Spring REST Docs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/practical-testing/07_learning_tests_and_spring_rest_docs.md)
+- [Operating AI Services with Observability and Guardrails](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/26_operating_ai_services_with_observability_and_guardrails.md)
+- [Mockito Stubbing and Interaction Verification](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-testing/02_mockito_stubbing_and_interaction_verification.md)
+- [Cross-Service Queries, CQRS, and Event Sourcing](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/10_cross_service_queries_cqrs_and_event_sourcing.md)
+- [Designing a Video-on-Demand Platform](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/18_designing_a_video_on_demand_platform.md)
+- [Applying DIP to OrderRepository](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/42_applying_dip_to_order_repository.md)
+- [Advanced Index Access and Index Management](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/09_advanced_index_access_and_index_management.md)
+- [Thymeleaf Template Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/07_thymeleaf_template_fundamentals.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
