@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Operating AI Services with Observability and Guardrails](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/26_operating_ai_services_with_observability_and_guardrails.md)
-- [Mockito Stubbing and Interaction Verification](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-testing/02_mockito_stubbing_and_interaction_verification.md)
-- [Cross-Service Queries, CQRS, and Event Sourcing](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/10_cross_service_queries_cqrs_and_event_sourcing.md)
-- [Designing a Video-on-Demand Platform](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/18_designing_a_video_on_demand_platform.md)
-- [Applying DIP to OrderRepository](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/42_applying_dip_to_order_repository.md)
-- [Advanced Index Access and Index Management](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/09_advanced_index_access_and_index_management.md)
-- [Thymeleaf Template Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/07_thymeleaf_template_fundamentals.md)
+- [Spring Data JPA Query Methods and Pagination](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-jpa/02_spring_data_jpa_query_methods_and_pagination.md)
+- [Applying a System Design Framework](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/03_applying_a_system_design_framework.md)
+- [Java 스레드 제어와 종료 동기화](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/09_controlling_and_stopping_java_threads.md)
+- [재고 서비스의 과부하에서 어떤 요청을 먼저 거절할까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/24_protecting_goodput_with_load_shedding.md)
+- [Reactive Programming and WebFlux Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-webflux/01_reactive_programming_and_webflux_fundamentals.md)
+- [Entity-Attribute-Value Modeling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/20_entity_attribute_value_modeling.md)
+- [Domain Models and Domain-Driven Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/01_domain_models_and_domain_driven_design.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
