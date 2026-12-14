@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Spring Data JPA Query Methods and Pagination](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-jpa/02_spring_data_jpa_query_methods_and_pagination.md)
-- [Applying a System Design Framework](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/03_applying_a_system_design_framework.md)
-- [Java 스레드 제어와 종료 동기화](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/09_controlling_and_stopping_java_threads.md)
-- [재고 서비스의 과부하에서 어떤 요청을 먼저 거절할까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/24_protecting_goodput_with_load_shedding.md)
-- [Reactive Programming and WebFlux Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-webflux/01_reactive_programming_and_webflux_fundamentals.md)
-- [Entity-Attribute-Value Modeling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/20_entity_attribute_value_modeling.md)
-- [Domain Models and Domain-Driven Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/01_domain_models_and_domain_driven_design.md)
+- [Advanced Spring Security Configuration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/11_advanced_spring_security_configuration.md)
+- [Context Switching and CPU Scheduling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/operation-system-interview/03_context_switching_and_cpu_scheduling.md)
+- [첫 Gradle 프로젝트, 의존성, 빌드 단계와 Daemon](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/gradle/02_building_java_projects_with_gradle.md)
+- [Thymeleaf Spring Integration and Form Binding](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/08_thymeleaf_spring_integration_and_forms.md)
+- [스레드의 기초와 첫 번째 Java 워커](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/multi_threading_and_concurrency/01_threads_and_first_worker.md)
+- [Alerting and Responding to Incidents with Grafana](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/observability/08_alerting_and_responding_to_incidents_with_grafana.md)
+- [한글 인코딩과 Windows MBCS 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/23_understanding_korean_encodings_and_windows_mbcs.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
