@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [시간 복잡도 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/03_understanding_time_complexity.md)
-- [Kotlin Coroutine Fundamentals: Jobs, Cancellation, and Exceptions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/01_kotlin_coroutine_fundamentals_jobs_and_cancellation.md)
-- [Aurora PostgreSQL Vacuum, Bloat, and Transaction ID Monitoring](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-postgresql/09_vacuum_bloat_and_transaction_id_monitoring.md)
-- [Extracting ApiTemplate](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/32_extracting_api_template.md)
-- [Spring Security Authentication Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/03_spring_security_authentication_architecture.md)
-- [Optimizing Post Details with CQRS](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/10_optimizing_post_details_with_cqrs.md)
-- [트레이드오프: 품질과 비용을 함께 비교해 결정하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-quality%E2%AD%90/04_evaluating_architectural_tradeoffs.md)
+- [Choreographing Order Sagas with Kafka](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/25_choreographing_order_sagas_with_kafka.md)
+- [Web Application Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/01_web_application_architecture.md)
+- [Building the First Server with Spring Boot](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/04_building_the_first_server_with_spring_boot.md)
+- [Designing Service Communication Contracts](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/06_designing_service_communication_contracts.md)
+- [Modeling Likes and Exact Counters](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/06_modeling_likes_and_exact_counters.md)
+- [Evaluating Semantic Search with BGE-M3](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-evaluation-harness/04_evaluating_semantic_search_with_bge_m3.md)
+- [JSON Storage, Queries, and Indexes Across Databases](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-sql/11_json_storage_queries_and_indexes_across_databases.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
