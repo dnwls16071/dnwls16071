@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Advanced Spring Security Configuration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/11_advanced_spring_security_configuration.md)
-- [Context Switching and CPU Scheduling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/operation-system-interview/03_context_switching_and_cpu_scheduling.md)
-- [첫 Gradle 프로젝트, 의존성, 빌드 단계와 Daemon](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/gradle/02_building_java_projects_with_gradle.md)
-- [Thymeleaf Spring Integration and Form Binding](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/08_thymeleaf_spring_integration_and_forms.md)
-- [스레드의 기초와 첫 번째 Java 워커](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/multi_threading_and_concurrency/01_threads_and_first_worker.md)
-- [Alerting and Responding to Incidents with Grafana](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/observability/08_alerting_and_responding_to_incidents_with_grafana.md)
-- [한글 인코딩과 Windows MBCS 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/23_understanding_korean_encodings_and_windows_mbcs.md)
+- [시간 복잡도 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/03_understanding_time_complexity.md)
+- [Kotlin Coroutine Fundamentals: Jobs, Cancellation, and Exceptions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/01_kotlin_coroutine_fundamentals_jobs_and_cancellation.md)
+- [Aurora PostgreSQL Vacuum, Bloat, and Transaction ID Monitoring](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-postgresql/09_vacuum_bloat_and_transaction_id_monitoring.md)
+- [Extracting ApiTemplate](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/32_extracting_api_template.md)
+- [Spring Security Authentication Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/03_spring_security_authentication_architecture.md)
+- [Optimizing Post Details with CQRS](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/10_optimizing_post_details_with_cqrs.md)
+- [트레이드오프: 품질과 비용을 함께 비교해 결정하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-quality%E2%AD%90/04_evaluating_architectural_tradeoffs.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
