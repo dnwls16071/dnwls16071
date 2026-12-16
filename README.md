@@ -12,10 +12,9 @@
 </p>
 
 <p align="center">
-  <img alt="Spring" src="https://img.shields.io/badge/Spring-43852D?style=flat-square&amp;logo=spring&amp;logoColor=white" />
-  <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-43852D?style=flat-square&amp;logo=springsecurity&amp;logoColor=white" />
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-43852D?style=flat-square&amp;logo=springboot&amp;logoColor=white" />
   <img alt="Spring Data JPA" src="https://img.shields.io/badge/Spring%20Data%20JPA-43852D?style=flat-square&amp;logo=spring&amp;logoColor=white" />
-  <img alt="Spring Batch" src="https://img.shields.io/badge/Spring%20Batch-43852D?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAuNDkgMTU2LjI3Ij48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTAsMTAxLjI5djExLjU3bDc1LjI0LDQzLjQxLDc1LjI1LTQzLjQxVjEwMS4yOUw3NS4yNCwxNDQuN1pNMCw3OC4xNFY4OS43MWw3NS4yNCw0My40MSw3NS4yNS00My40MVY3OC4xNEw3NS4yNCwxMjEuNTVaTTc1LjI0LDAsMCw0My40MVY2Ni41Nkw3NS4yNCwxMTBsNzUuMjUtNDMuNDFWNDMuNDFaIi8%2BPC9zdmc%2B" />
+  <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-43852D?style=flat-square&amp;logo=springsecurity&amp;logoColor=white" />
 </p>
 
 <p align="center">
@@ -30,7 +29,6 @@
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" />
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
   <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&amp;logo=redis&amp;logoColor=white" />
-  <img alt="Valkey" src="https://img.shields.io/badge/Valkey-5961FF?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgdmlld0JveD0iLTQgMSA3MCA3MSI%2BPHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTSAxMy41IDYwLjcgTCAxIDUyLjkgTCAxIDE5LjUgTCAzMS41IDIgTCA2MS4zIDE5LjUgTCA2MS4zIDU0LjYgTCAzMS4xIDcxLjcgTCAyMC41IDY1LjEgTCAyMC41IDUxIEwgMjAuNSA0OS4xIEwgMTQuOSA0NS42IEwgMTQuOSAyNy41IEwgMzEuMyAxOCBMIDQ3LjUgMjcuNSBMIDQ3LjUgNDYuNSBMIDM0LjcgNTMuNiBMIDM0LjcgNDYgQyAzOC41IDQ0LjUgNDEuMyA0MC43IDQxLjMgMzYuMyBDIDQxLjMgMzAuNSAzNi43IDI1LjkgMzEuMiAyNS45IEMgMjUuNiAyNS45IDIxIDMwLjUgMjEgMzYuMyBDIDIxIDQwLjcgMjMuOCA0NC41IDI3LjYgNDYgTCAyNy42IDYwLjUgTCAzMS4zIDYyLjggTCA1My42IDUwLjIgTCA1My42IDIzLjkgTCAzMS41IDEwLjkgTCA4LjcgMjQgTCA4LjcgNDguNiBMIDEzLjUgNTEuNiBMIDEzLjUgNjAuNyBaIE0gMzEuMiAzMS41IEMgMzMuNyAzMS41IDM1LjcgMzMuNyAzNS43IDM2LjMgQyAzNS43IDM4LjkgMzMuNyA0MSAzMS4yIDQxIEMgMjguNiA0MSAyNi43IDM4LjkgMjYuNyAzNi4zIEMgMjYuNyAzMy43IDI4LjYgMzEuNSAzMS4yIDMxLjUgWiIvPjwvc3ZnPg%3D%3D" />
   <img alt="OpenSearch" src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&amp;logo=opensearch&amp;logoColor=white" />
 </p>
 
