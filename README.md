@@ -68,13 +68,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Choreographing Order Sagas with Kafka](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/25_choreographing_order_sagas_with_kafka.md)
-- [Web Application Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/01_web_application_architecture.md)
-- [Building the First Server with Spring Boot](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/04_building_the_first_server_with_spring_boot.md)
-- [Designing Service Communication Contracts](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/06_designing_service_communication_contracts.md)
-- [Modeling Likes and Exact Counters](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/06_modeling_likes_and_exact_counters.md)
-- [Evaluating Semantic Search with BGE-M3](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-evaluation-harness/04_evaluating_semantic_search_with_bge_m3.md)
-- [JSON Storage, Queries, and Indexes Across Databases](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-sql/11_json_storage_queries_and_indexes_across_databases.md)
+- [Spring AOP Advice and Ordering](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-advanced/09_spring_aop_advice_and_ordering.md)
+- [JVM 기본 이론](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/06_understanding_jvm_fundamentals.md)
+- [Batching Indexing and Measuring Search Performance](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/19_batching_indexing_and_measuring_search_performance.md)
+- [JPA Inheritance Mapping and Mapped Superclasses](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jpa/06_jpa_inheritance_mapping_and_mapped_superclasses.md)
+- [Second Brain과 Codex](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ai_engineering/second_brain/03_building_a_second_brain_with_codex.md)
+- [CPU의 분기 예측, 비순차 실행과 추측 실행](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/operating-system/02_understanding_cpu_prediction_and_speculation.md)
+- [이중 연결 리스트 문제 풀이](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/data-structure-and-algorithms/06_doubly_linked_list_problems.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
