@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [송금 불일치에서 자동 복구의 경계 정하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/45_deciding_when_payout_recovery_can_be_automated.md)
-- [Designing a Metrics and Alerting System](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/32_designing_a_metrics_and_alerting_system.md)
-- [Verifying Board Behavior and Read Performance](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/13_verifying_board_behavior_and_read_performance.md)
-- [대칭키, 공개키 암호와 전자서명](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ssl-and-cryptography/02_understanding_symmetric_encryption_public_keys_and_signatures.md)
-- [Completing the Payment Workflow](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-system/08_completing_the_payment_workflow.md)
-- [Spring MVC Request Binding and HTTP Responses](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/06_spring_mvc_request_binding_and_http_responses.md)
-- [Optimizing CRUD Queries in MySQL](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/14_optimizing_crud_queries_in_mysql.md)
+- [Implementing the Point Cancel API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/22_implementing_the_point_cancel_api.md)
+- [Kotlin Suspending Functions: Execution and Composition](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/10_kotlin_suspending_functions_and_composition.md)
+- [Diagnosing Filesort and Enabling Early Termination](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/07_diagnosing_filesort_and_enabling_early_termination.md)
+- [Reranking Candidates with Cross-Encoders](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/27_reranking_candidates_with_cross_encoders.md)
+- [OAuth 2.0 Roles, Client Types, and Tokens](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/15_oauth2_roles_clients_and_tokens.md)
+- [Choosing R2DBC Query APIs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-r2dbc/02_choosing_r2dbc_query_apis.md)
+- [Spring Batch Parallelism and Transaction Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/16_spring_batch_parallelism_and_transaction_boundaries.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
