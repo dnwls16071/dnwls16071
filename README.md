@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [CI/CD, Push·Pull 배포와 GitOps](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/deploy/01_understanding_ci_cd_and_gitops.md)
-- [JPA Relationship Mappings and Ownership](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-spring-persistence/04_jpa_relationship_mappings_and_ownership.md)
-- [Triggering Jenkins Builds with GitHub Webhooks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jenkins/07_triggering_jenkins_builds_with_github_webhooks.md)
-- [Facade Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/01_facade_pattern.md)
-- [Cost-Based Optimization and Histograms](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/10_cost_based_optimization_and_histograms.md)
-- [Memory Management and Virtual Memory](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/operation-system-interview/04_memory_management_and_virtual_memory.md)
-- [Valkey Persistence, Memory, and High Availability](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/valkey/06_valkey_persistence_memory_and_high_availability.md)
+- [송금 불일치에서 자동 복구의 경계 정하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/45_deciding_when_payout_recovery_can_be_automated.md)
+- [Designing a Metrics and Alerting System](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/32_designing_a_metrics_and_alerting_system.md)
+- [Verifying Board Behavior and Read Performance](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/board-system/13_verifying_board_behavior_and_read_performance.md)
+- [대칭키, 공개키 암호와 전자서명](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ssl-and-cryptography/02_understanding_symmetric_encryption_public_keys_and_signatures.md)
+- [Completing the Payment Workflow](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-system/08_completing_the_payment_workflow.md)
+- [Spring MVC Request Binding and HTTP Responses](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/06_spring_mvc_request_binding_and_http_responses.md)
+- [Optimizing CRUD Queries in MySQL](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/14_optimizing_crud_queries_in_mysql.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
