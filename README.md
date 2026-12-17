@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [SQL Join Types and LATERAL Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-sql/01_sql_join_types_and_lateral_queries.md)
-- [Configuring a Kotlin Spring Boot Build](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/16_configuring_a_kotlin_spring_boot_build.md)
-- [Organizing Agent Work and Protecting Tests](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/02_organizing_agent_work_and_protecting_tests.md)
-- [카프카 설치하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%B9%B4%ED%94%84%EC%B9%B4%20%ED%95%B5%EC%8B%AC%20%EA%B0%80%EC%9D%B4%EB%93%9C%20-%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%8B%A4%EC%8B%9C%EA%B0%84%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80%20%EC%8A%A4%ED%8A%B8%EB%A6%BC%20%EC%B2%98%EB%A6%AC/02_installing_kafka.md)
-- [Following Success and Failure in Saga Choreography](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/06_following_success_and_failure_in_saga_choreography.md)
-- [Building a RAG Ingestion Pipeline](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/21_building_a_rag_ingestion_pipeline.md)
-- [B2B 파트너 API: 인증·요청 검증·인가와 키 수명주기 설계하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/engineering-design-training/07_designing_authentication_and_authorization_for_b2b_partner_apis.md)
+- [CI/CD, Push·Pull 배포와 GitOps](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/deploy/01_understanding_ci_cd_and_gitops.md)
+- [JPA Relationship Mappings and Ownership](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-spring-persistence/04_jpa_relationship_mappings_and_ownership.md)
+- [Triggering Jenkins Builds with GitHub Webhooks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jenkins/07_triggering_jenkins_builds_with_github_webhooks.md)
+- [Facade Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/01_facade_pattern.md)
+- [Cost-Based Optimization and Histograms](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/10_cost_based_optimization_and_histograms.md)
+- [Memory Management and Virtual Memory](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/operation-system-interview/04_memory_management_and_virtual_memory.md)
+- [Valkey Persistence, Memory, and High Availability](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/valkey/06_valkey_persistence_memory_and_high_availability.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
