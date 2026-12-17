@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Decorator Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/16_decorator_pattern.md)
-- [Valkey Cluster Sharding and Redis Migration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/valkey/07_valkey_cluster_sharding_and_redis_migration.md)
-- [외부 우선 순차 쓰기에서 추적할 요청이 사라지는 경우](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/12_external_first_reverses_the_failure.md)
-- [HTTP Methods and Their Properties](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/04_http_methods_and_their_properties.md)
-- [OAuth 2.0 Resource Server Scopes and Authorities](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/26_oauth2_resource_server_scopes_and_authorities.md)
-- [Facade Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/01_facade_pattern.md)
-- [품질 요구사항: 구조를 바꾸는 조건과 숨은 기대 찾기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-quality%E2%AD%90/01_identifying_quality_requirements.md)
+- [Analyzing Kafka-Based Event Architectures](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/09_analyzing_kafka_based_event_architectures.md)
+- [Domain Models and Domain-Driven Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/01_domain_models_and_domain_driven_design.md)
+- [외부 시스템이 지급 실패를 복잡하게 만드는 이유](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/03_external_failures_and_observability.md)
+- [Skills: 반복 작업을 재사용 가능한 워크플로로 만들기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/codex/06_automating_repetitive_tasks_with_skills.md)
+- [Cross-Service Queries, CQRS, and Event Sourcing](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/10_cross_service_queries_cqrs_and_event_sourcing.md)
+- [Cloud Deployment Workflows with Jenkins and SonarQube](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jenkins/06_cloud_deployment_workflows_with_jenkins_and_sonarqube.md)
+- [Cache Invalidation, Versioned Keys, and Consistency Windows](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/12_cache_invalidation_versioned_keys_and_consistency_windows.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
