@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Implementing the Point Cancel API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/22_implementing_the_point_cancel_api.md)
-- [Kotlin Suspending Functions: Execution and Composition](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/10_kotlin_suspending_functions_and_composition.md)
-- [Diagnosing Filesort and Enabling Early Termination](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/07_diagnosing_filesort_and_enabling_early_termination.md)
-- [Reranking Candidates with Cross-Encoders](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/27_reranking_candidates_with_cross_encoders.md)
-- [OAuth 2.0 Roles, Client Types, and Tokens](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/15_oauth2_roles_clients_and_tokens.md)
-- [Choosing R2DBC Query APIs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-r2dbc/02_choosing_r2dbc_query_apis.md)
-- [Spring Batch Parallelism and Transaction Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/16_spring_batch_parallelism_and_transaction_boundaries.md)
+- [Decorator Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/16_decorator_pattern.md)
+- [Valkey Cluster Sharding and Redis Migration](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/valkey/07_valkey_cluster_sharding_and_redis_migration.md)
+- [외부 우선 순차 쓰기에서 추적할 요청이 사라지는 경우](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/12_external_first_reverses_the_failure.md)
+- [HTTP Methods and Their Properties](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/04_http_methods_and_their_properties.md)
+- [OAuth 2.0 Resource Server Scopes and Authorities](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/26_oauth2_resource_server_scopes_and_authorities.md)
+- [Facade Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/01_facade_pattern.md)
+- [품질 요구사항: 구조를 바꾸는 조건과 숨은 기대 찾기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-quality%E2%AD%90/01_identifying_quality_requirements.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
