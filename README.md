@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Setting Up Reactive PostgreSQL Access](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-r2dbc/01_setting_up_reactive_postgresql_access.md)
-- [Garbage Collection and Memory Diagnostics](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/java-interview/02_garbage_collection_and_memory_diagnostics.md)
-- [Designing Parent–Child, Self-Query, and Conversational RAG](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/30_designing_parent_child_self_query_and_conversational_rag.md)
-- [Understanding Try-Confirm-Cancel](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/15_understanding_try_confirm_cancel.md)
-- [viem으로 로컬 Ethereum 트랜잭션 서명하고 전송하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/19_signing_and_sending_transactions_with_viem.md)
-- [카프카 설치하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%B9%B4%ED%94%84%EC%B9%B4%20%ED%95%B5%EC%8B%AC%20%EA%B0%80%EC%9D%B4%EB%93%9C%20-%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%8B%A4%EC%8B%9C%EA%B0%84%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80%20%EC%8A%A4%ED%8A%B8%EB%A6%BC%20%EC%B2%98%EB%A6%AC/02_installing_kafka.md)
-- [Using JDK Dynamic Proxies and Class-Based Proxies](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/04_using_jdk_dynamic_proxies_and_class_based_proxies.md)
+- [Active Code Reading and Pragmatic Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/readable-code/06_active_code_reading_and_pragmatic_design.md)
+- [Analyzing Kafka-Based Event Architectures](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/09_analyzing_kafka_based_event_architectures.md)
+- [Using Spring Templates and Callbacks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/34_using_spring_templates_and_callbacks.md)
+- [Spring Transaction Propagation Modes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/15_spring_transaction_propagation_modes.md)
+- [Applying the Dependency Inversion Principle](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/14_applying_the_dependency_inversion_principle.md)
+- [Reactive Programming and WebFlux Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-webflux/01_reactive_programming_and_webflux_fundamentals.md)
+- [병목 해소와 성능 개선을 위한 시스템 확장](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/load-testing-guideline/03_bottleneck_resolution_and_performance_optimization.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
