@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Active Code Reading and Pragmatic Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/readable-code/06_active_code_reading_and_pragmatic_design.md)
-- [Analyzing Kafka-Based Event Architectures](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/09_analyzing_kafka_based_event_architectures.md)
-- [Using Spring Templates and Callbacks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/34_using_spring_templates_and_callbacks.md)
-- [Spring Transaction Propagation Modes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-db/15_spring_transaction_propagation_modes.md)
-- [Applying the Dependency Inversion Principle](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/14_applying_the_dependency_inversion_principle.md)
-- [Reactive Programming and WebFlux Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-webflux/01_reactive_programming_and_webflux_fundamentals.md)
-- [병목 해소와 성능 개선을 위한 시스템 확장](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/load-testing-guideline/03_bottleneck_resolution_and_performance_optimization.md)
+- [NGINX Static Files, Virtual Hosts, and URL Rewriting](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/nginx/03_nginx_static_files_virtual_hosts_and_url_rewriting.md)
+- [CASE Expressions and Conditional Aggregation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database/05_case_expressions_and_conditional_aggregation.md)
+- [Codex 세션: 실행 이력을 보존하고 작업을 이어가는 방법](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/codex/01_why_sessions_matter.md)
+- [LLM Fundamentals for Backend Developers](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/01_llm_fundamentals_for_backend_developers.md)
+- [Scaling Bloom Filters with Splitting, Sharding, and Sub-Filters](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/05_scaling_bloom_filters_with_splitting_sharding_and_sub_filters.md)
+- [Kotlin Standard Library, Advanced Features, and Tooling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kotlin/11_kotlin_standard_library_advanced_features_and_tooling.md)
+- [JDBC and Hibernate Batching with Safe SQL](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-java-persistence/09_jdbc_and_hibernate_batching_with_safe_sql.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
