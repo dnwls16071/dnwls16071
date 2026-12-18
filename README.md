@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Aggregating Ad Clicks at Scale](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/21_aggregating_ad_clicks_at_scale.md)
-- [Distributed PostgreSQL with Citus and pg\_cron](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/07_distributed_postgresql_with_citus_and_pg_cron.md)
-- [서비스 라우트와 사용자 인증 보호하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-cloud/08_securing_service_routes_and_user_authentication.md)
-- [Integrating Spring AI with Dify](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/25_integrating_spring_ai_with_dify.md)
-- [URIs, URLs, and Browser Request Flow](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/02_uris_urls_and_browser_request_flow.md)
-- [Architecture Testing with ArchUnit](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-testing/06_architecture_testing_with_archunit.md)
-- [Facade Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/01_facade_pattern.md)
+- [Reliable Asynchronous Messaging Between Services](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/08_reliable_asynchronous_messaging_between_services.md)
+- [Managing Persistent Chroma Collections](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/07_managing_persistent_chroma_collections.md)
+- [상품 API 배포 전 과정과 복구 검증](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/deploy/09_validating_end_to_end_delivery_and_recovery.md)
+- [Cost-Based Optimization and Histograms](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/10_cost_based_optimization_and_histograms.md)
+- [애플리케이션은 무엇을 어디에 캐싱할까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/19_designing_application_caching.md)
+- [Spring Batch Database Pipelines and Scheduling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/14_spring_batch_database_pipelines_and_scheduling.md)
+- [Delivering Chat Events with SharedFlow](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/19_delivering_chat_events_with_shared_flow.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
