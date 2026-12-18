@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Analyzing Kafka-Based Event Architectures](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/09_analyzing_kafka_based_event_architectures.md)
-- [Domain Models and Domain-Driven Design](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/01_domain_models_and_domain_driven_design.md)
-- [외부 시스템이 지급 실패를 복잡하게 만드는 이유](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/03_external_failures_and_observability.md)
-- [Skills: 반복 작업을 재사용 가능한 워크플로로 만들기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/codex/06_automating_repetitive_tasks_with_skills.md)
-- [Cross-Service Queries, CQRS, and Event Sourcing](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/10_cross_service_queries_cqrs_and_event_sourcing.md)
-- [Cloud Deployment Workflows with Jenkins and SonarQube](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/jenkins/06_cloud_deployment_workflows_with_jenkins_and_sonarqube.md)
-- [Cache Invalidation, Versioned Keys, and Consistency Windows](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/12_cache_invalidation_versioned_keys_and_consistency_windows.md)
+- [Aggregating Ad Clicks at Scale](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/21_aggregating_ad_clicks_at_scale.md)
+- [Distributed PostgreSQL with Citus and pg\_cron](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/07_distributed_postgresql_with_citus_and_pg_cron.md)
+- [서비스 라우트와 사용자 인증 보호하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-cloud/08_securing_service_routes_and_user_authentication.md)
+- [Integrating Spring AI with Dify](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/25_integrating_spring_ai_with_dify.md)
+- [URIs, URLs, and Browser Request Flow](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/http/02_uris_urls_and_browser_request_flow.md)
+- [Architecture Testing with ArchUnit](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-testing/06_architecture_testing_with_archunit.md)
+- [Facade Pattern](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/design-pattern/01_facade_pattern.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
