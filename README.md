@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Building a Wallet Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-system/06_building_a_wallet_service.md)
-- [PostgreSQL 트랜잭션과 유일성 제약으로 지급 접수 보호하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/08_postgresql_transactions_and_unique_constraints.md)
-- [Designing a Web Crawler](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/13_designing_a_web_crawler.md)
-- [Keeping Application Services Technology Independent](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/41_keeping_application_services_technology_independent.md)
-- [JPA Type Mappings and Custom Hibernate Types](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-java-persistence/03_jpa_type_mappings_and_custom_hibernate_types.md)
-- [시니어 개발자의 판단력: 규칙 적용에서 맥락 이해로 성장하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architect-growth-and-leadership%E2%AD%90/03_growing_senior_developer_judgment_through_the_dreyfus_model.md)
-- [OAuth 2.0 Resource Server and Bearer Authentication](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/22_oauth2_resource_server_and_bearer_authentication.md)
+- [Reducing Random Access in Joins with Covering Indexes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/12_reducing_random_access_in_joins_with_covering_indexes.md)
+- [Spring Security Fundamentals for OAuth 2.0](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/14_spring_security_fundamentals_for_oauth2.md)
+- [gRPC Unary and Streaming RPC Patterns](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/grpc/02_grpc_unary_and_streaming_rpc_patterns.md)
+- [Aurora PostgreSQL Writer Load and Write-Path Diagnostics](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-postgresql/06_writer_load_and_write_path_diagnostics.md)
+- [Setting Up Reactive PostgreSQL Access](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-r2dbc/01_setting_up_reactive_postgresql_access.md)
+- [Spring Autowiring and Dependency Resolution](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-core/07_spring_autowiring_and_dependency_resolution.md)
+- [Designing Parent–Child, Self-Query, and Conversational RAG](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/30_designing_parent_child_self_query_and_conversational_rag.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
