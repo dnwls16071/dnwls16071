@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [NGINX Static Files, Virtual Hosts, and URL Rewriting](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/nginx/03_nginx_static_files_virtual_hosts_and_url_rewriting.md)
-- [CASE Expressions and Conditional Aggregation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database/05_case_expressions_and_conditional_aggregation.md)
-- [Codex 세션: 실행 이력을 보존하고 작업을 이어가는 방법](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/codex/01_why_sessions_matter.md)
-- [LLM Fundamentals for Backend Developers](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-ai/01_llm_fundamentals_for_backend_developers.md)
-- [Scaling Bloom Filters with Splitting, Sharding, and Sub-Filters](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/05_scaling_bloom_filters_with_splitting_sharding_and_sub_filters.md)
-- [Kotlin Standard Library, Advanced Features, and Tooling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kotlin/11_kotlin_standard_library_advanced_features_and_tooling.md)
-- [JDBC and Hibernate Batching with Safe SQL](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-java-persistence/09_jdbc_and_hibernate_batching_with_safe_sql.md)
+- [Building a Wallet Service](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-system/06_building_a_wallet_service.md)
+- [PostgreSQL 트랜잭션과 유일성 제약으로 지급 접수 보호하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/08_postgresql_transactions_and_unique_constraints.md)
+- [Designing a Web Crawler](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/13_designing_a_web_crawler.md)
+- [Keeping Application Services Technology Independent](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/41_keeping_application_services_technology_independent.md)
+- [JPA Type Mappings and Custom Hibernate Types](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-performance-java-persistence/03_jpa_type_mappings_and_custom_hibernate_types.md)
+- [시니어 개발자의 판단력: 규칙 적용에서 맥락 이해로 성장하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architect-growth-and-leadership%E2%AD%90/03_growing_senior_developer_judgment_through_the_dreyfus_model.md)
+- [OAuth 2.0 Resource Server and Bearer Authentication](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/22_oauth2_resource_server_and_bearer_authentication.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
