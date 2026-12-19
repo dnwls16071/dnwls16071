@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Reducing Random Access in Joins with Covering Indexes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-performance/12_reducing_random_access_in_joins_with_covering_indexes.md)
-- [Spring Security Fundamentals for OAuth 2.0](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-security/14_spring_security_fundamentals_for_oauth2.md)
-- [gRPC Unary and Streaming RPC Patterns](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/grpc/02_grpc_unary_and_streaming_rpc_patterns.md)
-- [Aurora PostgreSQL Writer Load and Write-Path Diagnostics](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aurora-postgresql/06_writer_load_and_write_path_diagnostics.md)
-- [Setting Up Reactive PostgreSQL Access](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-r2dbc/01_setting_up_reactive_postgresql_access.md)
-- [Spring Autowiring and Dependency Resolution](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-core/07_spring_autowiring_and_dependency_resolution.md)
-- [Designing Parent–Child, Self-Query, and Conversational RAG](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/30_designing_parent_child_self_query_and_conversational_rag.md)
+- [JVM과 GC, 객체의 동일성과 동등성](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/07_understanding_jvm_gc_and_object_identity.md)
+- [Spring Batch Database Pipelines and Scheduling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/14_spring_batch_database_pipelines_and_scheduling.md)
+- [Users·Catalogs·Orders의 API와 저장소 설계하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-cloud/07_modeling_users_catalogs_and_orders.md)
+- [Ethereum 계정, 키, 주소와 서명](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/15_ethereum_accounts_keys_and_signing.md)
+- [쿠버네티스 모니터링에서 메트릭 수집과 해석 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/15_kubernetes_monitoring.md)
+- [Applying DIP to OrderRepository](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/42_applying_dip_to_order_repository.md)
+- [Authentication, Sessions, JWT, and OAuth](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/07_authentication_sessions_jwt_and_oauth.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
