@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Stored Procedures, Functions, and Triggers](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database/11_stored_procedures_functions_and_triggers.md)
-- [Batch Processing and Transaction Sizing in MySQL](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/48_batch_processing_and_transaction_sizing.md)
-- [Designing User Registration and Password Storage](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/sns-system/02_designing_user_registration_and_password_storage.md)
-- [DB 커넥션 풀은 어느 정도로 잡을까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/26_sizing_database_connection_pools.md)
-- [CPU의 분기 예측, 비순차 실행과 추측 실행](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/operating-system/02_understanding_cpu_prediction_and_speculation.md)
-- [카프카 시작하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%B9%B4%ED%94%84%EC%B9%B4%20%ED%95%B5%EC%8B%AC%20%EA%B0%80%EC%9D%B4%EB%93%9C%20-%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%8B%A4%EC%8B%9C%EA%B0%84%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80%20%EC%8A%A4%ED%8A%B8%EB%A6%BC%20%EC%B2%98%EB%A6%AC/01_get_started_with_kafka.md)
-- [Designing a Hexagonal Member Application](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/03_designing_a_hexagonal_member_application.md)
+- [Terraform Workflow and AWS CLI Setup](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/terraform/01_terraform_workflow_and_aws_cli_setup.md)
+- [MySQL Stored Functions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/29_mysql_stored_functions.md)
+- [Testing and Improving Grounded LLM Outputs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/22_testing_and_improving_grounded_llm_outputs.md)
+- [작업의 성격과 처리 비용 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/multi_threading_and_concurrency/04_io_cpu_and_processing_costs.md)
+- [Preventing Double Booking Under Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/06_preventing_double_booking_under_concurrency.md)
+- [Grading Exact Matches, Regex, and JSON Schema](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-evaluation-harness/02_grading_exact_matches_regex_and_json_schema.md)
+- [Cache Fundamentals and Redis Cluster](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/01_cache_fundamentals_and_redis_cluster.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
