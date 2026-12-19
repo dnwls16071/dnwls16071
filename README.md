@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [JVM과 GC, 객체의 동일성과 동등성](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/java-internals%E2%AD%90/07_understanding_jvm_gc_and_object_identity.md)
-- [Spring Batch Database Pipelines and Scheduling](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-batch/14_spring_batch_database_pipelines_and_scheduling.md)
-- [Users·Catalogs·Orders의 API와 저장소 설계하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-cloud/07_modeling_users_catalogs_and_orders.md)
-- [Ethereum 계정, 키, 주소와 서명](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/15_ethereum_accounts_keys_and_signing.md)
-- [쿠버네티스 모니터링에서 메트릭 수집과 해석 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/15_kubernetes_monitoring.md)
-- [Applying DIP to OrderRepository](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/42_applying_dip_to_order_repository.md)
-- [Authentication, Sessions, JWT, and OAuth](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/network-and-web-interview/07_authentication_sessions_jwt_and_oauth.md)
+- [Stored Procedures, Functions, and Triggers](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database/11_stored_procedures_functions_and_triggers.md)
+- [Batch Processing and Transaction Sizing in MySQL](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/48_batch_processing_and_transaction_sizing.md)
+- [Designing User Registration and Password Storage](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/sns-system/02_designing_user_registration_and_password_storage.md)
+- [DB 커넥션 풀은 어느 정도로 잡을까](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/performance_architecture%E2%AD%90/26_sizing_database_connection_pools.md)
+- [CPU의 분기 예측, 비순차 실행과 추측 실행](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/operating-system/02_understanding_cpu_prediction_and_speculation.md)
+- [카프카 시작하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%B9%B4%ED%94%84%EC%B9%B4%20%ED%95%B5%EC%8B%AC%20%EA%B0%80%EC%9D%B4%EB%93%9C%20-%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%8B%A4%EC%8B%9C%EA%B0%84%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80%20%EC%8A%A4%ED%8A%B8%EB%A6%BC%20%EC%B2%98%EB%A6%AC/01_get_started_with_kafka.md)
+- [Designing a Hexagonal Member Application](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ddd/03_designing_a_hexagonal_member_application.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
