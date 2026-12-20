@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Kotlin Lazy Initialization, Delegation, and Sequences](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kotlin/07_kotlin_lazy_initialization_delegation_and_sequences.md)
-- [Querydsl JPA Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/querydsl/01_querydsl_jpa_fundamentals.md)
-- [Ingress와 Nginx로 HTTP 요청과 TLS 관리하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/11_ingress.md)
-- [Cross-Service Queries, CQRS, and Event Sourcing](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/10_cross_service_queries_cqrs_and_event_sourcing.md)
-- [Spring AOP Pointcut Expressions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-advanced/10_spring_aop_pointcut_expressions.md)
-- [Designing a Video-on-Demand Platform](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/18_designing_a_video_on_demand_platform.md)
-- [PostgreSQL MVCC, VACUUM, and Bloat Management](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/09_postgresql_mvcc_vacuum_and_bloat_management.md)
+- [Defining Ticketing Invariants](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/01_defining_ticketing_invariants.md)
+- [아키텍처 결정 전달: 이해관계자의 관심사로 설명하고 합의하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architect-growth-and-leadership%E2%AD%90/01_communicating_architectural_decisions_to_different_audiences.md)
+- [Jenkins Push와 Argo CD Pull을 결합하는 파이프라인](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/deploy/06_combining_jenkins_push_and_argo_cd_pull_delivery.md)
+- [Hardening an Orchestrated Saga for Recovery](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/37_hardening_an_orchestrated_saga_for_recovery.md)
+- [Redis Messaging and Command Execution Patterns](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/redis/13_redis_messaging_and_command_execution_patterns.md)
+- [InnoDB Record, Gap, and Next-Key Locks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/49_innodb_record_gap_and_next_key_locks.md)
+- [단일 연결 리스트의 구현과 경곗값](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/data-structure-and-algorithms/03_singly_linked_list.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
