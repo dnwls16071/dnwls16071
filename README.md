@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Terraform Workflow and AWS CLI Setup](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/terraform/01_terraform_workflow_and_aws_cli_setup.md)
-- [MySQL Stored Functions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/29_mysql_stored_functions.md)
-- [Testing and Improving Grounded LLM Outputs](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-rag/22_testing_and_improving_grounded_llm_outputs.md)
-- [작업의 성격과 처리 비용 이해하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/multi_threading_and_concurrency/04_io_cpu_and_processing_costs.md)
-- [Preventing Double Booking Under Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/06_preventing_double_booking_under_concurrency.md)
-- [Grading Exact Matches, Regex, and JSON Schema](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/llm-evaluation-harness/02_grading_exact_matches_regex_and_json_schema.md)
-- [Cache Fundamentals and Redis Cluster](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/01_cache_fundamentals_and_redis_cluster.md)
+- [송금 API부터 외부 전송까지 통합 테스트하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/40_testing_payout_api_integration.md)
+- [Implementing the Point Try API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/20_implementing_the_point_try_api.md)
+- [Designing Resilience and Observability Patterns](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-environment/02_designing_resilience_and_observability_patterns.md)
+- [Comparing Docker Containers and Virtual Machines](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/05_comparing_docker_containers_and_virtual_machines.md)
+- [Collector Exporters, Queues, Retries, and Delivery](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-tracing/13_collector_exporters_queues_retries_and_delivery.md)
+- [Tuning Debezium Snapshots, Offsets, and Batching](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/34_tuning_debezium_snapshots_offsets_and_batching.md)
+- [Building Cold Flows and Controlling Backpressure](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/16_building_cold_flows_and_controlling_backpressure.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
