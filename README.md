@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [병목 해소와 성능 개선을 위한 시스템 확장](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/load-testing-guideline/03_bottleneck_resolution_and_performance_optimization.md)
-- [Extracting Variable Behavior into Methods](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/27_extracting_variable_behavior_into_methods.md)
-- [Database Buffer Caching, Redis Rankings, and Fallbacks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/13_database_buffer_caching_redis_rankings_and_fallbacks.md)
-- [연결 리스트에서 버블·선택·삽입 정렬하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/data-structure-and-algorithms/20_sorting_linked_lists.md)
-- [Spring MVC Bean Validation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/11_spring_mvc_bean_validation.md)
-- [Inner Joins and Table Relationships](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database/01_inner_joins.md)
-- [Consistency Models and Regional Network Partitions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/distributed-system-interview/05_consistency_models_and_regional_network_partitions.md)
+- [Detecting Hot Keys and Preventing Cache Stampedes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/11_detecting_hot_keys_and_preventing_cache_stampedes.md)
+- [VPC, 서브넷, 라우팅 구성하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws/05_configuring_vpcs_subnets_and_routes.md)
+- [AWS Foundations for Amazon EKS](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws-eks/01_aws_foundations_for_eks.md)
+- [Designing Event-Driven Service Interactions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/12_designing_event_driven_service_interactions.md)
+- [Elasticsearch Document Operations and Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/elasticsearch/02_elasticsearch_document_operations_and_concurrency.md)
+- [Implementing the Point Confirm API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/21_implementing_the_point_confirm_api.md)
+- [Tuning COUNT and COUNT DISTINCT](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/27_tuning_count_and_count_distinct.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
