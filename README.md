@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Defining Ticketing Invariants](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/ticketing-system/01_defining_ticketing_invariants.md)
-- [아키텍처 결정 전달: 이해관계자의 관심사로 설명하고 합의하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architect-growth-and-leadership%E2%AD%90/01_communicating_architectural_decisions_to_different_audiences.md)
-- [Jenkins Push와 Argo CD Pull을 결합하는 파이프라인](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/deploy/06_combining_jenkins_push_and_argo_cd_pull_delivery.md)
-- [Hardening an Orchestrated Saga for Recovery](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/37_hardening_an_orchestrated_saga_for_recovery.md)
-- [Redis Messaging and Command Execution Patterns](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/redis/13_redis_messaging_and_command_execution_patterns.md)
-- [InnoDB Record, Gap, and Next-Key Locks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/49_innodb_record_gap_and_next_key_locks.md)
-- [단일 연결 리스트의 구현과 경곗값](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/data-structure-and-algorithms/03_singly_linked_list.md)
+- [03\_monitoring\_infrastructure\_and\_services\_with\_use\_and\_red](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-design-for-operations%E2%AD%90/03_monitoring_infrastructure_and_services_with_use_and_red.md)
+- [Distributed PostgreSQL with Citus and pg\_cron](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/07_distributed_postgresql_with_citus_and_pg_cron.md)
+- [Soft Delete and Data Lifecycle](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/17_soft_delete_and_data_lifecycle.md)
+- [Managing MySQL Connections](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/46_managing_mysql_connections.md)
+- [Explaining the Debezium Connect Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/12_explaining_the_debezium_connect_architecture.md)
+- [Spring Autowiring and Dependency Resolution](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-core/07_spring_autowiring_and_dependency_resolution.md)
+- [Spring Data JPA Specifications, Projections, and Native Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-jpa/05_spring_data_jpa_specifications_projections_and_native_queries.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
