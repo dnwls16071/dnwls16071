@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [송금 API부터 외부 전송까지 통합 테스트하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/payment-consistency/40_testing_payout_api_integration.md)
-- [Implementing the Point Try API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/20_implementing_the_point_try_api.md)
-- [Designing Resilience and Observability Patterns](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-environment/02_designing_resilience_and_observability_patterns.md)
-- [Comparing Docker Containers and Virtual Machines](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/05_comparing_docker_containers_and_virtual_machines.md)
-- [Collector Exporters, Queues, Retries, and Delivery](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-tracing/13_collector_exporters_queues_retries_and_delivery.md)
-- [Tuning Debezium Snapshots, Offsets, and Batching](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kafka/34_tuning_debezium_snapshots_offsets_and_batching.md)
-- [Building Cold Flows and Controlling Backpressure](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/coroutine/16_building_cold_flows_and_controlling_backpressure.md)
+- [Kotlin Lazy Initialization, Delegation, and Sequences](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kotlin/07_kotlin_lazy_initialization_delegation_and_sequences.md)
+- [Querydsl JPA Fundamentals](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/querydsl/01_querydsl_jpa_fundamentals.md)
+- [Ingress와 Nginx로 HTTP 요청과 TLS 관리하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/kubernetes/11_ingress.md)
+- [Cross-Service Queries, CQRS, and Event Sourcing](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/10_cross_service_queries_cqrs_and_event_sourcing.md)
+- [Spring AOP Pointcut Expressions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-advanced/10_spring_aop_pointcut_expressions.md)
+- [Designing a Video-on-Demand Platform](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/system-design%E2%AD%90/18_designing_a_video_on_demand_platform.md)
+- [PostgreSQL MVCC, VACUUM, and Bloat Management](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/09_postgresql_mvcc_vacuum_and_bloat_management.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
