@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [03\_monitoring\_infrastructure\_and\_services\_with\_use\_and\_red](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/architecture-design-for-operations%E2%AD%90/03_monitoring_infrastructure_and_services_with_use_and_red.md)
-- [Distributed PostgreSQL with Citus and pg\_cron](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/postgresql/07_distributed_postgresql_with_citus_and_pg_cron.md)
-- [Soft Delete and Data Lifecycle](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database-design/17_soft_delete_and_data_lifecycle.md)
-- [Managing MySQL Connections](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/46_managing_mysql_connections.md)
-- [Explaining the Debezium Connect Architecture](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/high-throughput-workflows/12_explaining_the_debezium_connect_architecture.md)
-- [Spring Autowiring and Dependency Resolution](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-core/07_spring_autowiring_and_dependency_resolution.md)
-- [Spring Data JPA Specifications, Projections, and Native Queries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-data-jpa/05_spring_data_jpa_specifications_projections_and_native_queries.md)
+- [병목 해소와 성능 개선을 위한 시스템 확장](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/load-testing-guideline/03_bottleneck_resolution_and_performance_optimization.md)
+- [Extracting Variable Behavior into Methods](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/toby-spring/27_extracting_variable_behavior_into_methods.md)
+- [Database Buffer Caching, Redis Rankings, and Fallbacks](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/13_database_buffer_caching_redis_rankings_and_fallbacks.md)
+- [연결 리스트에서 버블·선택·삽입 정렬하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/data-structure-and-algorithms/20_sorting_linked_lists.md)
+- [Spring MVC Bean Validation](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/spring-mvc/11_spring_mvc_bean_validation.md)
+- [Inner Joins and Table Relationships](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/database/01_inner_joins.md)
+- [Consistency Models and Regional Network Partitions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/interview/distributed-system-interview/05_consistency_models_and_regional_network_partitions.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
