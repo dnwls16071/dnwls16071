@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Designing Microservice Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%84%A4%EA%B3%84/%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%84%A4%EA%B3%84/10_designing_microservice_boundaries.md)
-- [SEI 성능 전술의 이해](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%84%A4%EA%B3%84/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%20%EC%84%B1%EB%8A%A5%20%EC%84%A4%EA%B3%84/09_understanding_performance_tactics.md)
-- [Provisioning AWS Networking, Storage, and IAM](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%9D%B8%ED%94%84%EB%9D%BC/terraform/02_provisioning_aws_network_storage_and_iam.md)
-- [REST API Design, gRPC, and CORS](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B3%B5%ED%95%99/%EB%A9%B4%EC%A0%91%20%EC%9E%90%EB%A3%8C/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%99%80%20%EC%9B%B9/06_rest_api_design_grpc_and_cors.md)
-- [Spring Batch Job Configuration and Execution](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8A%A4%ED%94%84%EB%A7%81/spring-batch/02_spring_batch_job_configuration_and_execution.md)
-- [OAuth 2.0 Grant Types and PKCE](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8A%A4%ED%94%84%EB%A7%81/spring-security/16_oauth2_grant_types_and_pkce.md)
-- [개발자에서 아키텍트로: 결정과 책임의 범위를 넓히는 네 단계](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%84%A4%EA%B3%84/%EC%95%84%ED%82%A4%ED%85%8D%ED%8A%B8%20%EC%84%B1%EC%9E%A5%EA%B3%BC%20%EB%A6%AC%EB%8D%94%EC%8B%AD/04_four_stages_of_growth_from_developer_to_architect.md)
+- [InnoDB 교착 상태의 원인 분석과 예방](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%A0%80%EC%9E%A5%EC%86%8C/mysql/51_InnoDB%20%EA%B5%90%EC%B0%A9%20%EC%83%81%ED%83%9C%EC%9D%98%20%EC%9B%90%EC%9D%B8%20%EB%B6%84%EC%84%9D%EA%B3%BC%20%EC%98%88%EB%B0%A9.md)
+- [Spring AI의 기본 개념과 LangChain 비교](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8A%A4%ED%94%84%EB%A7%81/spring-ai/02_Spring%20AI%EC%9D%98%20%EA%B8%B0%EB%B3%B8%20%EA%B0%9C%EB%85%90%EA%B3%BC%20LangChain%20%EB%B9%84%EA%B5%90.md)
+- [Valkey의 원자적 연산과 트랜잭션 및 잠금](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%A0%80%EC%9E%A5%EC%86%8C/valkey/04_Valkey%EC%9D%98%20%EC%9B%90%EC%9E%90%EC%A0%81%20%EC%97%B0%EC%82%B0%EA%B3%BC%20%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98%20%EB%B0%8F%20%EC%9E%A0%EA%B8%88.md)
+- [모놀리식 애플리케이션과 클린 아키텍처](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%84%A4%EA%B3%84/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98/02_%EB%AA%A8%EB%86%80%EB%A6%AC%EC%8B%9D%20%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%EA%B3%BC%20%ED%81%B4%EB%A6%B0%20%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98.md)
+- [자바 기반 Kafka 프로듀서 구현과 디버깅](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%9D%B8%ED%94%84%EB%9D%BC/kafka/18_%EC%9E%90%EB%B0%94%20%EA%B8%B0%EB%B0%98%20Kafka%20%ED%94%84%EB%A1%9C%EB%93%80%EC%84%9C%20%EA%B5%AC%ED%98%84%EA%B3%BC%20%EB%94%94%EB%B2%84%EA%B9%85.md)
+- [쿠키와 HTTP 세션을 활용한 로그인 구현](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8A%A4%ED%94%84%EB%A7%81/spring-mvc/12_%EC%BF%A0%ED%82%A4%EC%99%80%20HTTP%20%EC%84%B8%EC%85%98%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%EA%B5%AC%ED%98%84.md)
+- [스프링 시큐리티의 요청 및 메서드 인가](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8A%A4%ED%94%84%EB%A7%81/spring-security/08_%EC%8A%A4%ED%94%84%EB%A7%81%20%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0%EC%9D%98%20%EC%9A%94%EC%B2%AD%20%EB%B0%8F%20%EB%A9%94%EC%84%9C%EB%93%9C%20%EC%9D%B8%EA%B0%80.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
