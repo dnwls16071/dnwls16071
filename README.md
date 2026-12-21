@@ -66,13 +66,13 @@
 ## Technical Docs
 
 <!-- RECENT_HANDBOOK_DOCS:START -->
-- [Detecting Hot Keys and Preventing Cache Stampedes](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/cache/11_detecting_hot_keys_and_preventing_cache_stampedes.md)
-- [VPC, 서브넷, 라우팅 구성하기](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws/05_configuring_vpcs_subnets_and_routes.md)
-- [AWS Foundations for Amazon EKS](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/aws-eks/01_aws_foundations_for_eks.md)
-- [Designing Event-Driven Service Interactions](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/microservice-architecture%E2%AD%90/12_designing_event_driven_service_interactions.md)
-- [Elasticsearch Document Operations and Concurrency](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/elasticsearch/02_elasticsearch_document_operations_and_concurrency.md)
-- [Implementing the Point Confirm API](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/distributed-transaction/21_implementing_the_point_confirm_api.md)
-- [Tuning COUNT and COUNT DISTINCT](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/mysql/27_tuning_count_and_count_distinct.md)
+- [Designing Microservice Boundaries](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%84%A4%EA%B3%84/%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%84%A4%EA%B3%84/10_designing_microservice_boundaries.md)
+- [SEI 성능 전술의 이해](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%84%A4%EA%B3%84/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%20%EC%84%B1%EB%8A%A5%20%EC%84%A4%EA%B3%84/09_understanding_performance_tactics.md)
+- [Provisioning AWS Networking, Storage, and IAM](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%9D%B8%ED%94%84%EB%9D%BC/terraform/02_provisioning_aws_network_storage_and_iam.md)
+- [REST API Design, gRPC, and CORS](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B3%B5%ED%95%99/%EB%A9%B4%EC%A0%91%20%EC%9E%90%EB%A3%8C/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%99%80%20%EC%9B%B9/06_rest_api_design_grpc_and_cors.md)
+- [Spring Batch Job Configuration and Execution](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8A%A4%ED%94%84%EB%A7%81/spring-batch/02_spring_batch_job_configuration_and_execution.md)
+- [OAuth 2.0 Grant Types and PKCE](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8A%A4%ED%94%84%EB%A7%81/spring-security/16_oauth2_grant_types_and_pkce.md)
+- [개발자에서 아키텍트로: 결정과 책임의 범위를 넓히는 네 단계](https://github.com/dnwls16071/backend-engineering-handbook/blob/main/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%84%A4%EA%B3%84/%EC%95%84%ED%82%A4%ED%85%8D%ED%8A%B8%20%EC%84%B1%EC%9E%A5%EA%B3%BC%20%EB%A6%AC%EB%8D%94%EC%8B%AD/04_four_stages_of_growth_from_developer_to_architect.md)
 <!-- RECENT_HANDBOOK_DOCS:END -->
 
 ## GitHub Activity
